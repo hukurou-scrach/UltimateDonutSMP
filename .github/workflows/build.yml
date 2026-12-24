@@ -48,8 +48,8 @@ jobs:
       - name: Upload Shaded Jar
         uses: actions/upload-artifact@v7
         with:
-          name: UltimateDonutSmp-${{ steps.metadata.outputs.version }}
-          path: target/UltimateDonutSmp-*.jar
+          name: RadonMC-CORE-${{ steps.metadata.outputs.version }}
+          path: target/RadonMC-CORE-*.jar
           if-no-files-found: error
 
       - name: Update Nightly Tag
@@ -63,9 +63,9 @@ jobs:
         uses: softprops/action-gh-release@v3
         with:
           tag_name: "v${{ steps.metadata.outputs.version }}-pre"
-          name: "UltimateDonutSMP v${{ steps.metadata.outputs.version }}-pre (nightly)"
+          name: "RadonMC-CORE v${{ steps.metadata.outputs.version }}-pre (nightly)"
           body: |
-            ### UltimateDonutSMP v${{ steps.metadata.outputs.version }}-pre
+            ### RadonMC-CORE v${{ steps.metadata.outputs.version }}-pre
             This is an automated pre-release build, updated in place on every push to `main`.
 
             - **Commit:** ${{ github.sha }}
