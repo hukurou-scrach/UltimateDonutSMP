@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="images/mainn.png" alt="UltimateDonutSmp" width="720">
+  <img src="images/mainn.png" alt="RadonMC-CORE" width="720">
 </p>
 
-<h1 align="center">UltimateDonutSmp</h1>
+<h1 align="center">RadonMC-CORE</h1>
 
 <p align="center">
   Free Paper, Purpur, Pufferfish, Spigot, and Folia plugin for DonutSMP-style Minecraft servers.
@@ -18,7 +18,7 @@
 
 ## Overview
 
-UltimateDonutSmp is a complete Paper Minecraft server plugin built for DonutSMP-style survival networks. It combines player economy, teams, homes, warps, random teleport, shop, sell, worth, crates, shards, PvP systems, staff utilities, network communication, and GUI-driven workflows into one plugin.
+RadonMC-CORE is a complete Paper Minecraft server plugin built for DonutSMP-style survival networks. It combines player economy, teams, homes, warps, random teleport, shop, sell, worth, crates, shards, PvP systems, staff utilities, network communication, and GUI-driven workflows into one plugin.
 
 The goal is to reduce the number of separate plugins required for a modern SMP server while keeping configuration, player data, permissions, placeholders, and staff operations consistent across the entire server experience.
 
@@ -94,7 +94,7 @@ Gameplay clips:
 | Optional network layer | Redis for cross-server staff chat, alerts, maintenance, reports, helpop, and server status |
 | Build environment | Maven available as `mvn`, internet access, and a JDK 21 or newer toolchain (CI builds on JDK 25) |
 
-Required plugins (the server will not enable UltimateDonutSmp without them):
+Required plugins (the server will not enable RadonMC-CORE without them):
 
 - PlaceholderAPI
 - ProtocolLib
@@ -128,7 +128,7 @@ The build compiles the codebase against the target API and packages a single uni
 
 Generated artifact is saved to the `target/` directory:
 
-- `UltimateDonutSmp-1.6.jar` (shaded JAR)
+- `RadonMC-CORE-1.6.jar` (shaded JAR)
 
 ## Installation
 

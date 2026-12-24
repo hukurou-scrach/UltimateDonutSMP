@@ -2,8 +2,8 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.bx</groupId>
-  <artifactId>ultimatedonutsmp</artifactId>
-  <name>ultimatedonutsmp</name>
+  <artifactId>radonmc-core</artifactId>
+  <name>RadonMC-CORE</name>
   <version>1.5</version>
   <build>
     <sourceDirectory>${source.directory}</sourceDirectory>
@@ -14,7 +14,7 @@
         <directory>src/main/resources</directory>
       </resource>
     </resources>
-    <finalName>UltimateDonutSmp-${project.version}</finalName>
+    <finalName>RadonMC-CORE-${project.version}</finalName>
     <plugins>
       <plugin>
         <artifactId>maven-compiler-plugin</artifactId>
